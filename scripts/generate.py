@@ -67,6 +67,10 @@ FONT = {
     "Z": ["#####", "....#", "...#.", "..#..", ".#...", "#....", "#####"],
     " ": ["....."] * 7,
     "_": [".....", ".....", ".....", ".....", ".....", ".....", "#####"],
+    "0": [".###.", "#...#", "#..##", "#.#.#", "##..#", "#...#", ".###."],
+    "1": ["..#..", ".##..", "..#..", "..#..", "..#..", "..#..", ".###."],
+    "2": [".###.", "#...#", "....#", "...#.", "..#..", ".#...", "#####"],
+    "3": ["####.", "....#", "....#", ".###.", "....#", "....#", "####."],
     "+": [".....", "..#..", "..#..", "#####", "..#..", "..#..", "....."],
     "/": ["....#", "...#.", "...#.", "..#..", ".#...", ".#...", "#...."],
     ".": [".....", ".....", ".....", ".....", ".....", ".##..", ".##.."],
@@ -670,6 +674,101 @@ def signal(data):
     return "\n".join(out)
 
 
+# ------------------------------------------------------------------- avatar
+def load_avatar():
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "avatar.json")) as f:
+        return json.load(f)
+
+
+def runs_path(rows, ch, px, ox, oy):
+    """One path covering every pixel of colour `ch`, merged into horizontal runs."""
+    d = []
+    for y, row in enumerate(rows):
+        x = 0
+        while x < len(row):
+            if row[x] == ch:
+                st = x
+                while x < len(row) and row[x] == ch:
+                    x += 1
+                d.append(f"M{ox + st * px} {oy + y * px}h{(x - st) * px}v{px}h-{(x - st) * px}z")
+            else:
+                x += 1
+    return "".join(d)
+
+
+def avatar(data):
+    """Pixel-art portrait as a 'player select' card with idle animations."""
+    av = load_avatar()
+    rows, pal = av["rows"], av["palette"]
+    gw, gh = len(rows[0]), len(rows)
+    px = 5
+    W = gw * px + 40
+    ox, oy = 20, 62
+    H = oy + gh * px + 78
+    filled = {(x, y) for y, r in enumerate(rows) for x, c in enumerate(r) if c != "."}
+    # Outline: empty cells touching the character, drawn as glowing neon pixels.
+    edge_top = [(x, y) for y in range(gh) for x in range(gw) if (x, y) not in filled and
+                any((x + a, y + b) in filled for a, b in ((1, 0), (-1, 0), (0, 1), (0, -1)))]
+    out_rows = [["."] * gw for _ in range(gh)]
+    for (x, y) in edge_top:
+        out_rows[y][x] = "o"
+    out_rows = ["".join(r) for r in out_rows]
+    s = [svg_open(W, H), f'<defs>{GLOW}<filter id="ng" x="-20%" y="-20%" width="140%" height="140%">'
+         f'<feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
+         f'<pattern id="pd" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="1.4" height="1.4" fill="#fff" fill-opacity="0.07"/></pattern>'
+         f'<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{GREEN}" stop-opacity="0"/>'
+         f'<stop offset="1" stop-color="{GREEN}" stop-opacity="0.22"/></linearGradient>'
+         f'<clipPath id="card"><rect width="{W}" height="{H}" rx="10"/></clipPath></defs>',
+         f'<style>.bob{{animation:bob 2.4s steps(1) infinite}}@keyframes bob{{50%{{transform:translateY({px}px)}}}}'
+         f'.blink{{animation:bl 4.6s steps(1) infinite}}@keyframes bl{{0%,93%{{opacity:0}}94%,97%{{opacity:1}}98%{{opacity:0}}}}'
+         f'.neon{{animation:nf 3.2s linear infinite}}@keyframes nf{{0%,100%{{fill:{RED}}}50%{{fill:{GREEN}}}}}'
+         f'.ns{{animation:ns 3.2s linear infinite}}@keyframes ns{{0%,100%{{stroke:{RED};stroke-dashoffset:0}}50%{{stroke:{GREEN}}}100%{{stroke-dashoffset:-{2 * (W + H)}}}}}'
+         f'.sc{{animation:sc 3.5s linear infinite}}@keyframes sc{{from{{transform:translateY(-60px)}}to{{transform:translateY({H}px)}}}}'
+         f'.fl{{animation:fl 4s ease-in-out infinite}}@keyframes fl{{0%{{transform:translateY(0);opacity:0}}20%{{opacity:1}}100%{{transform:translateY(-70px);opacity:0}}}}'
+         f'.gl{{animation:gl 5s linear infinite}}@keyframes gl{{0%,80%{{opacity:0}}84%{{opacity:1}}90%,100%{{opacity:0}}}}'
+         f'@media (prefers-reduced-motion: reduce){{.bob,.blink,.neon,.ns,.sc,.fl,.gl{{animation:none}}}}</style>',
+         f'<g clip-path="url(#card)"><rect width="{W}" height="{H}" fill="{BG}"/><rect width="{W}" height="{H}" fill="url(#pd)"/>']
+    # Floating red/green pixels behind the character.
+    rng = random.Random(11)
+    for i in range(14):
+        x = rng.randint(8, W - 12)
+        y = rng.randint(oy + 40, oy + gh * px - 10)
+        col = RED if i % 2 else GREEN
+        s.append(f'<rect class="fl" style="animation-delay:-{rng.uniform(0, 4):.2f}s" x="{x}" y="{y}" width="4" height="4" fill="{col}" opacity="0.8"/>')
+    title, tw = pixel_text("PLAYER 1", 0, 0, 3, TEXT)
+    s.append(f'<g transform="translate({(W - tw) / 2:.0f} 22)">{title}</g>')
+    s.append(f'<path d="M20 52H{W - 20}" stroke="{BORDER}"/>')
+    s.append('<g class="bob">')
+    s.append(f'<path class="neon" d="{runs_path(out_rows, "o", px, ox, oy)}" fill="{RED}" opacity="0.9" filter="url(#ng)"/>')
+    for ch, col in pal.items():
+        d = runs_path(rows, ch, px, ox, oy)
+        if d:
+            s.append(f'<path d="{d}" fill="{col}"/>')
+    # Blink: eyelids cover the eyes for a moment.
+    lids = "".join(f'<rect x="{ox + (ex - 1) * px}" y="{oy + ey * px}" width="{3 * px}" height="{px}"/>' for ex, ey in av["eyes"])
+    s.append(f'<g class="blink" fill="{pal["e"]}">{lids}</g>')
+    # Glint across both lenses.
+    for (x0, y0, x1, y1) in av["lenses"]:
+        s.append(f'<path class="gl" d="M{ox + (x0 + 2) * px} {oy + (y1 - 1) * px}l{px * 3} -{px * 4}h{px}l-{px * 3} {px * 4}z" fill="#ffffff" opacity="0"/>')
+    s.append("</g>")
+    s.append(f'<rect class="sc" x="0" y="0" width="{W}" height="60" fill="url(#scan)"/>')
+    # Name plate + XP bar driven by real data.
+    by = oy + gh * px + 14
+    s.append(f'<rect x="20" y="{by}" width="{W - 40}" height="52" rx="6" fill="{PANEL}" stroke="{BORDER}"/>')
+    s.append(f'<text x="32" y="{by + 21}" fill="{TEXT}" font-size="13" font-weight="bold">ABDESSAMAD</text>')
+    s.append(f'<text x="{W - 32}" y="{by + 21}" fill="{GREEN}" font-size="12" text-anchor="end">LVL {data["repos"]}</text>')
+    bw = W - 64
+    xp = min(1.0, data["contributions"] / 365)
+    s.append(f'<rect x="32" y="{by + 31}" width="{bw}" height="8" rx="2" fill="{BORDER}"/>')
+    s.append(f'<rect x="32" y="{by + 31}" width="{max(bw * xp, 4):.0f}" height="8" rx="2" fill="{RED}">'
+             f'<animate attributeName="width" values="0;{max(bw * xp, 4):.0f}" dur="1.6s" fill="freeze"/></rect>')
+    s.append(f'<text x="32" y="{by + 50}" fill="{MUTED}" font-size="9.5">XP {data["contributions"]} / 365 contributions</text>')
+    s.append(f'</g><rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="10" fill="none" stroke="{BORDER}"/>'
+             f'<rect class="ns" x="1" y="1" width="{W - 2}" height="{H - 2}" rx="10" fill="none" stroke="{RED}" stroke-width="2" '
+             f'stroke-dasharray="60 {2 * (W + H) - 60}" filter="url(#ig)"/></svg>')
+    return "\n".join(s)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", help="JSON file with pre-fetched data (local preview)")
@@ -687,7 +786,8 @@ def main():
     today = dt.date.today().isoformat()
     os.makedirs(OUT, exist_ok=True)
     files = {"banner.svg": banner(data), "dashboard.svg": dashboard(data, today),
-             "roots.svg": roots(data), "signal.svg": signal(data)}
+             "roots.svg": roots(data), "signal.svg": signal(data),
+             "avatar.svg": avatar(data)}
     for name in ICONS:
         files[f"icons/{name}.svg"] = icon_file(name)
     for key, title in (("about", "ABOUT ME"), ("stack", "TECH STACK"), ("activity", "LANGUAGES + ACTIVITY"),

@@ -6,6 +6,8 @@
   <img src="./assets/headers/about.svg" width="100%" alt="About me" />
 </p>
 
+<img src="./assets/avatar.svg" align="right" width="230" alt="Pixel-art portrait of Abdessamad as Player 1" />
+
 I'm **Abdessamad El Jazouly**, a software engineering student from Morocco <img src="./assets/icons/flag.svg" width="20" align="center" alt="Morocco" />. I build full-stack apps on **Spring Boot** and **Angular / React**, and I like plugging **AI** into them: agents that call real services, local LLMs, computer vision.
 
 <img src="./assets/icons/server.svg" width="22" align="center" alt="" />&nbsp; **Building:** microservices with Spring Cloud and an AI assistant that talks to them through MCP tools<br/>
