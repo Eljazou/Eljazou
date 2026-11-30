@@ -13,13 +13,13 @@
 <path d="M254 166L254.0 252.0" stroke="#222a35"/>
 <path d="M254 166L179.5 209.0" stroke="#222a35"/>
 <path d="M254 166L179.5 123.0" stroke="#222a35"/>
-<polygon points="254.0,80.0 308.7,134.4 294.5,189.4 254.0,202.7 222.3,184.3 223.2,148.2" fill="#ff3b4a" fill-opacity="0.18" stroke="#ff3b4a" stroke-width="1.6"/>
+<polygon points="254.0,80.0 309.0,134.2 300.5,192.8 254.0,212.3 219.4,186.0 222.2,147.6" fill="#ff3b4a" fill-opacity="0.18" stroke="#ff3b4a" stroke-width="1.6"/>
 <circle cx="254.0" cy="80.0" r="3.2" fill="#22d37a" filter="url(#g)"/>
-<circle cx="308.7" cy="134.4" r="3.2" fill="#22d37a" filter="url(#g)"/>
-<circle cx="294.5" cy="189.4" r="3.2" fill="#22d37a" filter="url(#g)"/>
-<circle cx="254.0" cy="202.7" r="3.2" fill="#22d37a" filter="url(#g)"/>
-<circle cx="222.3" cy="184.3" r="3.2" fill="#22d37a" filter="url(#g)"/>
-<circle cx="223.2" cy="148.2" r="3.2" fill="#22d37a" filter="url(#g)"/>
+<circle cx="309.0" cy="134.2" r="3.2" fill="#22d37a" filter="url(#g)"/>
+<circle cx="300.5" cy="192.8" r="3.2" fill="#22d37a" filter="url(#g)"/>
+<circle cx="254.0" cy="212.3" r="3.2" fill="#22d37a" filter="url(#g)"/>
+<circle cx="219.4" cy="186.0" r="3.2" fill="#22d37a" filter="url(#g)"/>
+<circle cx="222.2" cy="147.6" r="3.2" fill="#22d37a" filter="url(#g)"/>
 <text x="254.0" y="66.0" fill="#e6edf3" font-size="12" text-anchor="middle">Java</text>
 <text x="344.1" y="118.0" fill="#e6edf3" font-size="12" text-anchor="start">JavaScript</text>
 <text x="344.1" y="222.0" fill="#e6edf3" font-size="12" text-anchor="start">HTML</text>
@@ -30,54 +30,54 @@
 <rect x="508" y="16" width="476" height="300" rx="8" fill="#0f1318" stroke="#222a35"/>
 <text x="528" y="46" fill="#22d37a" font-size="13" letter-spacing="1">&gt; top languages</text>
 <clipPath id="strip"><rect x="528" y="58" width="436" height="10" rx="5"/></clipPath><g clip-path="url(#strip)">
-<rect x="528.0" y="58" width="184.7" height="10" fill="#ff3b4a"/>
-<rect x="712.2" y="58" width="99.8" height="10" fill="#ff6a3d"/>
-<rect x="811.4" y="58" width="54.9" height="10" fill="#f2a93b"/>
-<rect x="865.8" y="58" width="34.0" height="10" fill="#b9d53f"/>
-<rect x="899.3" y="58" width="33.8" height="10" fill="#5fd65c"/>
-<rect x="932.6" y="58" width="31.9" height="10" fill="#22d37a"/>
+<rect x="528.0" y="58" width="166.8" height="10" fill="#ff3b4a"/>
+<rect x="694.3" y="58" width="91.3" height="10" fill="#ff6a3d"/>
+<rect x="785.1" y="58" width="65.2" height="10" fill="#f2a93b"/>
+<rect x="849.7" y="58" width="48.6" height="10" fill="#b9d53f"/>
+<rect x="897.8" y="58" width="36.3" height="10" fill="#5fd65c"/>
+<rect x="933.7" y="58" width="30.8" height="10" fill="#22d37a"/>
 </g>
 <circle cx="533" cy="96" r="5" fill="#ff3b4a"/>
 <text x="548" y="100" fill="#e6edf3" font-size="13">Java</text>
-<text x="964" y="100" fill="#22d37a" font-size="13" text-anchor="end">40.0%</text>
+<text x="964" y="100" fill="#22d37a" font-size="13" text-anchor="end">36.2%</text>
 <rect x="528" y="107" width="436" height="3" rx="1.5" fill="#222a35"/>
 <rect x="528" y="107" width="436.0" height="3" rx="1.5" fill="#ff3b4a"/>
 <circle cx="533" cy="130" r="5" fill="#ff6a3d"/>
 <text x="548" y="134" fill="#e6edf3" font-size="13">JavaScript</text>
-<text x="964" y="134" fill="#22d37a" font-size="13" text-anchor="end">21.6%</text>
+<text x="964" y="134" fill="#22d37a" font-size="13" text-anchor="end">19.8%</text>
 <rect x="528" y="141" width="436" height="3" rx="1.5" fill="#222a35"/>
-<rect x="528" y="141" width="235.0" height="3" rx="1.5" fill="#ff6a3d"/>
+<rect x="528" y="141" width="238.1" height="3" rx="1.5" fill="#ff6a3d"/>
 <circle cx="533" cy="164" r="5" fill="#f2a93b"/>
 <text x="548" y="168" fill="#e6edf3" font-size="13">HTML</text>
-<text x="964" y="168" fill="#22d37a" font-size="13" text-anchor="end">11.8%</text>
+<text x="964" y="168" fill="#22d37a" font-size="13" text-anchor="end">14.1%</text>
 <rect x="528" y="175" width="436" height="3" rx="1.5" fill="#222a35"/>
-<rect x="528" y="175" width="128.8" height="3" rx="1.5" fill="#f2a93b"/>
+<rect x="528" y="175" width="169.6" height="3" rx="1.5" fill="#f2a93b"/>
 <circle cx="533" cy="198" r="5" fill="#b9d53f"/>
 <text x="548" y="202" fill="#e6edf3" font-size="13">Python</text>
-<text x="964" y="202" fill="#22d37a" font-size="13" text-anchor="end">7.3%</text>
+<text x="964" y="202" fill="#22d37a" font-size="13" text-anchor="end">10.5%</text>
 <rect x="528" y="209" width="436" height="3" rx="1.5" fill="#222a35"/>
-<rect x="528" y="209" width="79.3" height="3" rx="1.5" fill="#b9d53f"/>
+<rect x="528" y="209" width="126.1" height="3" rx="1.5" fill="#b9d53f"/>
 <circle cx="533" cy="232" r="5" fill="#5fd65c"/>
 <text x="548" y="236" fill="#e6edf3" font-size="13">PHP</text>
-<text x="964" y="236" fill="#22d37a" font-size="13" text-anchor="end">7.2%</text>
+<text x="964" y="236" fill="#22d37a" font-size="13" text-anchor="end">7.8%</text>
 <rect x="528" y="243" width="436" height="3" rx="1.5" fill="#222a35"/>
-<rect x="528" y="243" width="78.7" height="3" rx="1.5" fill="#5fd65c"/>
+<rect x="528" y="243" width="94.0" height="3" rx="1.5" fill="#5fd65c"/>
 <circle cx="533" cy="266" r="5" fill="#22d37a"/>
 <text x="548" y="270" fill="#e6edf3" font-size="13">TypeScript</text>
-<text x="964" y="270" fill="#22d37a" font-size="13" text-anchor="end">6.8%</text>
+<text x="964" y="270" fill="#22d37a" font-size="13" text-anchor="end">6.6%</text>
 <rect x="528" y="277" width="436" height="3" rx="1.5" fill="#222a35"/>
-<rect x="528" y="277" width="74.4" height="3" rx="1.5" fill="#22d37a"/>
+<rect x="528" y="277" width="79.5" height="3" rx="1.5" fill="#22d37a"/>
 <text x="528" y="300" fill="#7d8794" font-size="11">updated 2026-11-30</text>
 <rect x="16" y="332" width="968" height="122" rx="8" fill="#0f1318" stroke="#222a35"/>
 <text x="40" y="370" fill="#7d8794" font-size="12">public repos</text>
 <text x="40" y="420" fill="#22d37a" font-size="36">30</text>
 <path d="M260 356V430" stroke="#222a35"/>
 <text x="282" y="370" fill="#7d8794" font-size="12">commits · last 12 months</text>
-<text x="282" y="420" fill="#ff3b4a" font-size="36">0</text>
+<text x="282" y="420" fill="#ff3b4a" font-size="36">239</text>
 <path d="M502 356V430" stroke="#222a35"/>
 <text x="524" y="370" fill="#7d8794" font-size="12">pull requests</text>
 <text x="524" y="420" fill="#22d37a" font-size="36">0</text>
 <path d="M744 356V430" stroke="#222a35"/>
 <text x="766" y="370" fill="#7d8794" font-size="12">stars earned</text>
-<text x="766" y="420" fill="#ff3b4a" font-size="36">0</text>
+<text x="766" y="420" fill="#ff3b4a" font-size="36">37</text>
 </svg>
