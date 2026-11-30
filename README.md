@@ -2,17 +2,41 @@
   <img src="./assets/banner.svg" width="100%" alt="Abdessamad El Jazouly · Full-Stack Developer · Java / Spring · AI Engineering · Morocco" />
 </p>
 
-<h2 align="center">About me</h2>
+<p align="center">
+  <img src="./assets/headers/about.svg" width="100%" alt="About me" />
+</p>
 
-I'm **Abdessamad El Jazouly**, a software engineering student from Morocco 🇲🇦. I build full-stack apps on **Spring Boot** and **Angular / React**, and I like plugging **AI** into them: agents that call real services, local LLMs, computer vision.
+I'm **Abdessamad El Jazouly**, a software engineering student from Morocco <img src="./assets/icons/flag.svg" width="20" align="center" alt="Morocco" />. I build full-stack apps on **Spring Boot** and **Angular / React**, and I like plugging **AI** into them: agents that call real services, local LLMs, computer vision.
 
-- 🏦 **Building:** microservices with Spring Cloud and an AI assistant that talks to them through MCP tools
-- 🧠 **Exploring:** neuroevolution, steering behaviours, local LLMs with Ollama, computer vision
-- 📱 **Also shipping:** Flutter and React Native mobile apps
-- 🎯 **Open to:** a final-year (PFE) internship and freelance work
-- 💬 **Ask me about:** Java, Spring, Angular, or anything AI
+<img src="./assets/icons/server.svg" width="22" align="center" alt="" />&nbsp; **Building:** microservices with Spring Cloud and an AI assistant that talks to them through MCP tools<br/>
+<img src="./assets/icons/neural.svg" width="22" align="center" alt="" />&nbsp; **Exploring:** neuroevolution, steering behaviours, local LLMs with Ollama, computer vision<br/>
+<img src="./assets/icons/phone.svg" width="22" align="center" alt="" />&nbsp; **Also shipping:** Flutter and React Native mobile apps<br/>
+<img src="./assets/icons/radar.svg" width="22" align="center" alt="" />&nbsp; **Open to:** a final-year (PFE) internship and freelance work<br/>
+<img src="./assets/icons/terminal.svg" width="22" align="center" alt="" />&nbsp; **Ask me about:** Java, Spring, Angular, or anything AI
 
-<h2 align="center">Tech stack</h2>
+<details>
+<summary><b><code>$ cat about.json --verbose</code></b> (click to expand)</summary>
+
+```json
+{
+  "name": "Abdessamad El Jazouly",
+  "based_in": "Morocco",
+  "role": "Full-stack developer, AI on the side",
+  "backend": ["Java", "Spring Boot", "Spring Cloud", "Spring AI", "Python"],
+  "frontend": ["Angular", "React", "TypeScript", "Tailwind"],
+  "mobile": ["Flutter", "React Native"],
+  "ai": ["MCP agents", "Ollama", "neuroevolution", "computer vision"],
+  "data": ["MySQL", "H2", "Firebase", "Supabase"],
+  "currently": "looking for a PFE internship",
+  "fun_fact": "my F1 cars learn to race on their own"
+}
+```
+
+</details>
+
+<p align="center">
+  <img src="./assets/headers/stack.svg" width="100%" alt="Tech stack" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-0f1318?style=for-the-badge&logo=openjdk&logoColor=ff3b4a" alt="Java" />
@@ -34,32 +58,81 @@ I'm **Abdessamad El Jazouly**, a software engineering student from Morocco 🇲�
   <img src="https://img.shields.io/badge/Docker-0f1318?style=for-the-badge&logo=docker&logoColor=ff3b4a" alt="Docker" />
 </p>
 
-<h2 align="center">Languages and activity</h2>
+<p align="center">
+  <img src="./assets/headers/activity.svg" width="100%" alt="Languages and activity" />
+</p>
 
 <p align="center">
   <img src="./assets/dashboard.svg" width="100%" alt="Language radar, top languages, and GitHub stats" />
 </p>
 
-<h2 align="center">Featured projects</h2>
+<p align="center">
+  <img src="./assets/signal.svg" width="100%" alt="Contribution grid swept by an animated red signal" />
+</p>
 
-| Project | What it is | Stack |
-|---|---|---|
-| 🏁 [**simulation-f1**](https://github.com/Eljazou/simulation-f1) · [play it](https://eljazou.github.io/simulation-f1/) | Top-down F1 race where every car is steered by forces, with opponents trained by neuroevolution | JavaScript · p5.js |
-| 🏦 [**ebank_ms_app**](https://github.com/Eljazou/ebank_ms_app) | Online bank as microservices, with an AI agent that answers through MCP tools on web, Discord and Telegram | Spring Cloud · Spring AI · Angular |
-| 📱 [**eljazouly_app**](https://github.com/Eljazou/eljazouly_app) | Multi-platform app with notes, auth and a 100% local AI assistant | Flutter · Supabase · Ollama |
-| 🎥 [**iaperformance**](https://github.com/Eljazou/iaperformance) | Office video analysis: person tracking, orientation, engagement score, concentration model | Python · computer vision |
-| 🧾 [**pfa-facturation**](https://github.com/Eljazou/pfa-facturation) | FacturaPro: invoicing platform with validation workflow, PDF + QR, dashboards, Stripe | React · Redux · Firebase |
-| 💄 [**lsshopping**](https://github.com/Eljazou/lsshopping) | Trilingual (AR / FR / EN, RTL) cosmetics store with cash-on-delivery orders | React · Tailwind · Firestore |
+<p align="center">
+  <img src="./assets/headers/projects.svg" width="100%" alt="Featured projects" />
+</p>
 
-<h2 align="center">Contact</h2>
+<p align="center">
+  <a href="https://eljazou.github.io/simulation-f1/"><img src="./assets/projects/simulation-f1.svg" width="49%" alt="simulation-f1" /></a>
+  <a href="https://github.com/Eljazou/ebank_ms_app"><img src="./assets/projects/ebank_ms_app.svg" width="49%" alt="ebank_ms_app" /></a>
+  <a href="https://github.com/Eljazou/eljazouly_app"><img src="./assets/projects/eljazouly_app.svg" width="49%" alt="eljazouly_app" /></a>
+  <a href="https://github.com/Eljazou/iaperformance"><img src="./assets/projects/iaperformance.svg" width="49%" alt="iaperformance" /></a>
+  <a href="https://github.com/Eljazou/pfa-facturation"><img src="./assets/projects/pfa-facturation.svg" width="49%" alt="pfa-facturation" /></a>
+  <a href="https://github.com/Eljazou/lsshopping"><img src="./assets/projects/lsshopping.svg" width="49%" alt="lsshopping" /></a>
+</p>
+
+<p align="center"><sub>Click a card to open the project. The F1 card launches the game in your browser.</sub></p>
+
+<details>
+<summary><b><code>$ ./diagram ebank_ms_app</code></b> (an interactive architecture diagram, click to expand)</summary>
+<br/>
+
+```mermaid
+%%{init: {'theme':'dark', 'themeVariables': {'primaryColor':'#0f1318','primaryBorderColor':'#ff3b4a','primaryTextColor':'#e6edf3','lineColor':'#22d37a','secondaryColor':'#0f1318','tertiaryColor':'#0a0c10'}}}%%
+flowchart LR
+    subgraph Clients
+        FE["Angular front"]
+        DC["Discord"]
+        TG["Telegram"]
+    end
+    GW["gateway-service"]
+    EU["discovery · Eureka"]
+    CS["customer_service"]
+    ES["ebank_service"]
+    BOT["ebank-bot · Spring AI"]
+    LLM(("LLM"))
+
+    FE --> GW
+    FE --> BOT
+    DC <--> BOT
+    TG <--> BOT
+    GW --> CS
+    GW --> ES
+    ES -- "Feign + circuit breaker" --> CS
+    BOT -- "MCP tools" --> CS
+    BOT -- "MCP tools" --> ES
+    BOT <--> LLM
+    CS -.-> EU
+    ES -.-> EU
+    GW -.-> EU
+```
+
+</details>
+
+<p align="center">
+  <img src="./assets/headers/contact.svg" width="100%" alt="Contact" />
+</p>
 
 <p align="center">
   <a href="https://github.com/Eljazou"><img src="https://img.shields.io/badge/GitHub-Eljazou-0f1318?style=for-the-badge&logo=github&logoColor=22d37a&labelColor=0f1318&color=ff3b4a" alt="GitHub" /></a>
-  <a href="https://eljazou.github.io/simulation-f1/"><img src="https://img.shields.io/badge/Live_demo-F1_sim-0f1318?style=for-the-badge&logo=githubpages&logoColor=22d37a&labelColor=0f1318&color=ff3b4a" alt="Live demo" /></a>
+  <a href="https://eljazou.github.io/simulation-f1/"><img src="https://img.shields.io/badge/Play-F1_simulator-0f1318?style=for-the-badge&logo=githubpages&logoColor=22d37a&labelColor=0f1318&color=ff3b4a" alt="Play the F1 simulator" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Eljazou&label=profile%20views&color=ff3b4a&style=for-the-badge" alt="Profile views" />
 </p>
 
 <p align="center">
   <img src="./assets/roots.svg" width="100%" alt="Contributions over the last 52 weeks" />
 </p>
 
-<sub>Cards are drawn by <a href="./scripts/generate.py"><code>scripts/generate.py</code></a> from live GitHub data and refreshed daily by a GitHub Action.</sub>
+<sub>Every card on this page is drawn by <a href="./scripts/generate.py"><code>scripts/generate.py</code></a> from live GitHub data and redrawn daily by a GitHub Action.</sub>
