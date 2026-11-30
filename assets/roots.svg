@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >
+<defs>
+<linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff3b4a"/><stop offset="1" stop-color="#ff3b4a" stop-opacity="0.25"/></linearGradient>
+<filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="249" rx="10" fill="#0a0c10" stroke="#222a35"/>
+<path d="" stroke="#3b434e" stroke-width="0.9" fill="none" opacity="0.8"/>
+<path d="M500 0V24" stroke="#3b434e" stroke-width="5"/>
+<rect x="42.5" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="60.2" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="77.9" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="95.6" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="113.2" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="130.9" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="148.6" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="166.3" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="184.0" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="201.7" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="219.4" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="237.1" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="254.8" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="272.5" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="290.2" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="307.9" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="325.6" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="343.2" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="360.9" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="378.6" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="396.3" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="414.0" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="431.7" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="449.4" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="467.1" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="484.8" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="502.5" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="520.2" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="537.9" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="555.6" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="573.2" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="590.9" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="608.6" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="626.3" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="644.0" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="661.7" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="679.4" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="697.1" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="714.8" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="732.5" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="750.2" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="767.9" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="785.6" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="803.2" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="820.9" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="838.6" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="856.3" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="874.0" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="891.7" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="909.4" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="927.1" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="944.8" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<g filter="url(#g)"></g>
+<path d="M40 208.5H960" stroke="#222a35"/>
+<text x="40" y="236" fill="#7d8794" font-size="12">52 weeks of contributions</text>
+<text x="960" y="236" fill="#e6edf3" font-size="12" text-anchor="end"><tspan fill="#ff3b4a">0</tspan> in the last year · best week <tspan fill="#22d37a">0</tspan></text>
+</svg>
