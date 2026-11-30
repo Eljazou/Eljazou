@@ -73,7 +73,7 @@
 <text x="40" y="420" fill="#22d37a" font-size="36">30</text>
 <path d="M260 356V430" stroke="#222a35"/>
 <text x="282" y="370" fill="#7d8794" font-size="12">commits · last 12 months</text>
-<text x="282" y="420" fill="#ff3b4a" font-size="36">240</text>
+<text x="282" y="420" fill="#ff3b4a" font-size="36">241</text>
 <path d="M502 356V430" stroke="#222a35"/>
 <text x="524" y="370" fill="#7d8794" font-size="12">pull requests</text>
 <text x="524" y="420" fill="#22d37a" font-size="36">0</text>
