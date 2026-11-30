@@ -51,20 +51,7 @@
    25
   ]
  ],
- "lenses": [
-  [
-   11,
-   23,
-   22,
-   30
-  ],
-  [
-   24,
-   23,
-   35,
-   30
-  ]
- ],
+ "lenses": [],
  "rows": [
   "............................................",
   "............................................",
@@ -89,14 +76,14 @@
   ".........fgeqqqqdccccccccccdqqqqqeg.........",
   ".........dfqqqeeeedcccccdjeffeqqqef.........",
   "..........feeeaaaaaaaacdeaaaaaaaaae.........",
-  "...........hiiiiiiiiiihfhiiiiiiiiiih........",
-  ".........hhhfeffbeeebnhhhgseebffbbfh........",
-  ".........eehsefeesrsfbhnhesrseffbfeh........",
-  ".........qeheqqjjqjqfehfhqqjjqqqfejh........",
-  ".........qeheddqqqqqfdhjhqqdddcdfejh........",
-  "..........jhfcccccdeedhqhjddccceejjh........",
-  "..........jhjejddjffddhdhffeejeeqjjh........",
-  "..........jhhhhhhhhhhhhchhhhhhhhhhhh........",
+  "...........eqqqqqqqqqqqqqqqqqqqqqqee........",
+  ".........eeeqqqqqeeeqqqqqgeeeqqqqqfe........",
+  ".........eeqqqqqqsrsqqqqqqsrsqqqqqee........",
+  ".........qeqqqqjjqjqqqqeqqqjjqqqqqje........",
+  ".........qeqqddqqqqqqdqeqqqdddcdqqje........",
+  "..........jqqcccccdqqdqeqjddcccqqjje........",
+  "..........jqjqjddjqqddqdqqqqqjqqqjje........",
+  "..........jqddccccqdjcccqjdcddddqeee........",
   "..........jeddccccqdjccjejdcddddqe..........",
   "...........eqqdqddqeffegfjdddddqee..........",
   "...........eeqqqqqqegfeggfjdqqqjfd..........",
