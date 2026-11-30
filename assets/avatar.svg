@@ -45,6 +45,6 @@
 <text x="32" y="417" fill="#e6edf3" font-size="13" font-weight="bold">ABDESSAMAD</text>
 <text x="228" y="417" fill="#22d37a" font-size="12" text-anchor="end">LVL 30</text>
 <rect x="32" y="427" width="196" height="8" rx="2" fill="#222a35"/>
-<rect x="32" y="427" width="142" height="8" rx="2" fill="#ff3b4a"><animate attributeName="width" values="0;142" dur="1.6s" fill="freeze"/></rect>
-<text x="32" y="446" fill="#7d8794" font-size="9.5">XP 265 / 365 contributions</text>
+<rect x="32" y="427" width="144" height="8" rx="2" fill="#ff3b4a"><animate attributeName="width" values="0;144" dur="1.6s" fill="freeze"/></rect>
+<text x="32" y="446" fill="#7d8794" font-size="9.5">XP 268 / 365 contributions</text>
 </g><rect x="1" y="1" width="258" height="458" rx="10" fill="none" stroke="#222a35"/><rect class="ns" x="1" y="1" width="258" height="458" rx="10" fill="none" stroke="#ff3b4a" stroke-width="2" stroke-dasharray="60 1380" filter="url(#ig)"/></svg>
