@@ -129,6 +129,7 @@ flowchart LR
 
 <p align="center">
   <a href="https://github.com/Eljazou"><img src="https://img.shields.io/badge/GitHub-Eljazou-0f1318?style=for-the-badge&logo=github&logoColor=22d37a&labelColor=0f1318&color=ff3b4a" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/abdessamad-eljazouly/"><img src="https://img.shields.io/badge/LinkedIn-abdessamad--eljazouly-0f1318?style=for-the-badge&labelColor=0f1318&color=22d37a" alt="LinkedIn" /></a>
   <a href="https://eljazou.github.io/simulation-f1/"><img src="https://img.shields.io/badge/Play-F1_simulator-0f1318?style=for-the-badge&logo=githubpages&logoColor=22d37a&labelColor=0f1318&color=ff3b4a" alt="Play the F1 simulator" /></a>
   <img src="https://komarev.com/ghpvc/?username=Eljazou&label=profile%20views&color=ff3b4a&style=for-the-badge" alt="Profile views" />
 </p>
