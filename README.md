@@ -65,7 +65,7 @@ I'm **Abdessamad El Jazouly**, a software engineering student from Morocco <img 
 </p>
 
 <p align="center">
-  <img src="./assets/dashboard.svg" width="100%" alt="Language radar, top languages, and GitHub stats" />
+  <img src="./assets/dashboard.svg?v=2" width="100%" alt="Language radar, top languages, and GitHub stats" />
 </p>
 
 <p align="center">

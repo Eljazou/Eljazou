@@ -34,6 +34,7 @@ RED = "#ff3b4a"
 GREEN = "#22d37a"
 # Ramp for the top-language bars, red to green.
 RAMP = ["#ff3b4a", "#ff6a3d", "#f2a93b", "#b9d53f", "#5fd65c", "#22d37a"]
+PIN_LANG = "Java"  # shown first in the language cards
 MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace"
 
 # ---------------------------------------------------------------- pixel font
@@ -285,7 +286,10 @@ def dashboard(data, today):
     W, H = 1000, 470
     langs = sorted(data["languages"].items(), key=lambda kv: -kv[1])
     total = sum(v for _, v in langs) or 1
+    # The headline language always leads the cards, whatever the daily numbers say.
+    langs = [kv for kv in langs if kv[0] == PIN_LANG] + [kv for kv in langs if kv[0] != PIN_LANG]
     top = [(k, v / total) for k, v in langs[:6]]
+    top_share = max((v for _, v in top), default=1)
 
     s = [svg_open(W, H), f"""<defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
 <rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="10" fill="{BG}" stroke="{BORDER}"/>"""]
@@ -306,7 +310,7 @@ def dashboard(data, today):
         s.append(f'<polygon points="{" ".join(f"{a:.1f},{b:.1f}" for a, b in p)}" fill="none" stroke="{BORDER}"/>')
     for (a, b) in pts(lambda i: R):
         s.append(f'<path d="M{cx} {cy}L{a:.1f} {b:.1f}" stroke="{BORDER}"/>')
-    peak = math.sqrt(top[0][1]) if top else 1
+    peak = math.sqrt(top_share)
     vals = [math.sqrt(top[i][1]) / peak if i < len(top) else 0 for i in range(n)]
     p = pts(lambda i: R * max(vals[i], 0.04))
     s.append(f'<polygon points="{" ".join(f"{a:.1f},{b:.1f}" for a, b in p)}" fill="{RED}" fill-opacity="0.18" stroke="{RED}" stroke-width="1.6"/>')
@@ -335,7 +339,7 @@ def dashboard(data, today):
         s.append(f'<text x="{x0 + 20}" y="{y}" fill="{TEXT}" font-size="13">{escape(name)}</text>')
         s.append(f'<text x="{x0 + wbar}" y="{y}" fill="{GREEN}" font-size="13" text-anchor="end">{share * 100:.1f}%</text>')
         s.append(f'<rect x="{x0}" y="{y + 7}" width="{wbar}" height="3" rx="1.5" fill="{BORDER}"/>')
-        s.append(f'<rect x="{x0}" y="{y + 7}" width="{max(wbar * share / top[0][1], 3):.1f}" height="3" rx="1.5" fill="{RAMP[i]}"/>')
+        s.append(f'<rect x="{x0}" y="{y + 7}" width="{max(wbar * share / top_share, 3):.1f}" height="3" rx="1.5" fill="{RAMP[i]}"/>')
     s.append(f'<text x="528" y="300" fill="{MUTED}" font-size="11">updated {today}</text>')
 
     # Stats row.
