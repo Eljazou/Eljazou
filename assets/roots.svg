@@ -4,39 +4,39 @@
 <filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <rect x="0.5" y="0.5" width="999" height="249" rx="10" fill="#0a0c10" stroke="#222a35"/>
-<path d="M500 0C500 45 66.5 134 66.5 193.7M500 0C500 42 84.2 141 84.2 201.0M500 0C500 48 208.1 134 208.1 193.7M500 0C500 43 225.8 141 225.8 201.0M500 0C500 41 243.5 141 243.5 201.0M500 0C500 48 261.2 138 261.2 198.3M500 0C500 58 314.2 141 314.2 201.0M500 0C500 56 331.9 138 331.9 198.3M500 0C500 55 367.3 138 367.3 198.3M500 0C500 44 385.0 141 385.0 201.0M500 0C500 51 402.7 134 402.7 193.7M500 0C500 46 491.2 130 491.2 189.7M500 0C500 43 508.8 128 508.8 187.8M500 0C500 42 526.5 90 526.5 149.9M500 0C500 44 544.2 138 544.2 198.3M500 0C500 59 561.9 130 561.9 189.7M500 0C500 57 579.6 115 579.6 174.5M500 0C500 56 774.2 130 774.2 189.7M500 0C500 56 791.9 130 791.9 189.7M500 0C500 44 809.6 124 809.6 184.2M500 0C500 46 827.3 132 827.3 191.6M500 0C500 53 845.0 128 845.0 187.8M500 0C500 55 862.7 106 862.7 165.8M500 0C500 57 880.4 70 880.4 129.8M500 0C500 58 898.1 35 898.1 95.0M500 0C500 42 915.8 113 915.8 173.0M500 0C500 52 951.2 118 951.2 177.6" stroke="#3b434e" stroke-width="0.9" fill="none" opacity="0.8"/>
+<path d="M500 0C500 45 66.5 133 66.5 192.6M500 0C500 42 208.1 135 208.1 194.5M500 0C500 48 225.8 141 225.8 201.3M500 0C500 43 243.5 141 243.5 201.3M500 0C500 41 261.2 139 261.2 198.8M500 0C500 48 314.2 141 314.2 201.3M500 0C500 58 331.9 139 331.9 198.8M500 0C500 56 367.3 137 367.3 196.6M500 0C500 55 402.7 135 402.7 194.5M500 0C500 44 491.2 131 491.2 190.8M500 0C500 51 508.8 106 508.8 166.1M500 0C500 46 526.5 114 526.5 174.0M500 0C500 43 544.2 139 544.2 198.8M500 0C500 42 561.9 109 561.9 168.7M500 0C500 44 774.2 131 774.2 190.8M500 0C500 59 791.9 131 791.9 190.8M500 0C500 57 809.6 126 809.6 185.8M500 0C500 56 827.3 131 827.3 190.8M500 0C500 56 845.0 131 845.0 190.8M500 0C500 44 862.7 109 862.7 168.7M500 0C500 46 880.4 35 880.4 95.0M500 0C500 53 898.1 79 898.1 138.5M500 0C500 55 915.8 124 915.8 184.2M500 0C500 57 951.2 120 951.2 179.6" stroke="#3b434e" stroke-width="0.9" fill="none" opacity="0.8"/>
 <path d="M500 0V24" stroke="#3b434e" stroke-width="5"/>
 <rect x="42.5" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
-<rect x="60.2" y="193.7" width="12.7" height="14.3" fill="url(#bar)"/>
-<rect x="77.9" y="201.0" width="12.7" height="7.0" fill="url(#bar)"/>
+<rect x="60.2" y="192.6" width="12.7" height="15.4" fill="url(#bar)"/>
+<rect x="77.9" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
 <rect x="95.6" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
 <rect x="113.2" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
 <rect x="130.9" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
 <rect x="148.6" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
 <rect x="166.3" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
 <rect x="184.0" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
-<rect x="201.7" y="193.7" width="12.7" height="14.3" fill="url(#bar)"/>
-<rect x="219.4" y="201.0" width="12.7" height="7.0" fill="url(#bar)"/>
-<rect x="237.1" y="201.0" width="12.7" height="7.0" fill="url(#bar)"/>
-<rect x="254.8" y="198.3" width="12.7" height="9.7" fill="url(#bar)"/>
+<rect x="201.7" y="194.5" width="12.7" height="13.5" fill="url(#bar)"/>
+<rect x="219.4" y="201.3" width="12.7" height="6.7" fill="url(#bar)"/>
+<rect x="237.1" y="201.3" width="12.7" height="6.7" fill="url(#bar)"/>
+<rect x="254.8" y="198.8" width="12.7" height="9.2" fill="url(#bar)"/>
 <rect x="272.5" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
 <rect x="290.2" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
-<rect x="307.9" y="201.0" width="12.7" height="7.0" fill="url(#bar)"/>
-<rect x="325.6" y="198.3" width="12.7" height="9.7" fill="url(#bar)"/>
+<rect x="307.9" y="201.3" width="12.7" height="6.7" fill="url(#bar)"/>
+<rect x="325.6" y="198.8" width="12.7" height="9.2" fill="url(#bar)"/>
 <rect x="343.2" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
-<rect x="360.9" y="198.3" width="12.7" height="9.7" fill="url(#bar)"/>
-<rect x="378.6" y="201.0" width="12.7" height="7.0" fill="url(#bar)"/>
-<rect x="396.3" y="193.7" width="12.7" height="14.3" fill="url(#bar)"/>
+<rect x="360.9" y="196.6" width="12.7" height="11.4" fill="url(#bar)"/>
+<rect x="378.6" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
+<rect x="396.3" y="194.5" width="12.7" height="13.5" fill="url(#bar)"/>
 <rect x="414.0" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
 <rect x="431.7" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
 <rect x="449.4" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
 <rect x="467.1" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
-<rect x="484.8" y="189.7" width="12.7" height="18.3" fill="url(#bar)"/>
-<rect x="502.5" y="187.8" width="12.7" height="20.2" fill="url(#bar)"/>
-<rect x="520.2" y="149.9" width="12.7" height="58.1" fill="url(#bar)"/>
-<rect x="537.9" y="198.3" width="12.7" height="9.7" fill="url(#bar)"/>
-<rect x="555.6" y="189.7" width="12.7" height="18.3" fill="url(#bar)"/>
-<rect x="573.2" y="174.5" width="12.7" height="33.5" fill="url(#bar)"/>
+<rect x="484.8" y="190.8" width="12.7" height="17.2" fill="url(#bar)"/>
+<rect x="502.5" y="166.1" width="12.7" height="41.9" fill="url(#bar)"/>
+<rect x="520.2" y="174.0" width="12.7" height="34.0" fill="url(#bar)"/>
+<rect x="537.9" y="198.8" width="12.7" height="9.2" fill="url(#bar)"/>
+<rect x="555.6" y="168.7" width="12.7" height="39.3" fill="url(#bar)"/>
+<rect x="573.2" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
 <rect x="590.9" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
 <rect x="608.6" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
 <rect x="626.3" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
@@ -47,19 +47,19 @@
 <rect x="714.8" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
 <rect x="732.5" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
 <rect x="750.2" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
-<rect x="767.9" y="189.7" width="12.7" height="18.3" fill="url(#bar)"/>
-<rect x="785.6" y="189.7" width="12.7" height="18.3" fill="url(#bar)"/>
-<rect x="803.2" y="184.2" width="12.7" height="23.8" fill="url(#bar)"/>
-<rect x="820.9" y="191.6" width="12.7" height="16.4" fill="url(#bar)"/>
-<rect x="838.6" y="187.8" width="12.7" height="20.2" fill="url(#bar)"/>
-<rect x="856.3" y="165.8" width="12.7" height="42.2" fill="url(#bar)"/>
-<rect x="874.0" y="129.8" width="12.7" height="78.2" fill="url(#bar)"/>
-<rect x="891.7" y="95.0" width="12.7" height="113.0" fill="url(#bar)"/>
-<rect x="909.4" y="173.0" width="12.7" height="35.0" fill="url(#bar)"/>
+<rect x="767.9" y="190.8" width="12.7" height="17.2" fill="url(#bar)"/>
+<rect x="785.6" y="190.8" width="12.7" height="17.2" fill="url(#bar)"/>
+<rect x="803.2" y="185.8" width="12.7" height="22.2" fill="url(#bar)"/>
+<rect x="820.9" y="190.8" width="12.7" height="17.2" fill="url(#bar)"/>
+<rect x="838.6" y="190.8" width="12.7" height="17.2" fill="url(#bar)"/>
+<rect x="856.3" y="168.7" width="12.7" height="39.3" fill="url(#bar)"/>
+<rect x="874.0" y="95.0" width="12.7" height="113.0" fill="url(#bar)"/>
+<rect x="891.7" y="138.5" width="12.7" height="69.5" fill="url(#bar)"/>
+<rect x="909.4" y="184.2" width="12.7" height="23.8" fill="url(#bar)"/>
 <rect x="927.1" y="205.0" width="12.7" height="3.0" fill="url(#bar)"/>
-<rect x="944.8" y="177.6" width="12.7" height="30.4" fill="url(#bar)"/>
-<g filter="url(#g)"><circle cx="66.5" cy="193.7" r="1.8" fill="#22d37a"/><circle cx="84.2" cy="201.0" r="1.8" fill="#22d37a"/><circle cx="208.1" cy="193.7" r="1.8" fill="#22d37a"/><circle cx="225.8" cy="201.0" r="1.8" fill="#22d37a"/><circle cx="243.5" cy="201.0" r="1.8" fill="#22d37a"/><circle cx="261.2" cy="198.3" r="1.8" fill="#22d37a"/><circle cx="314.2" cy="201.0" r="1.8" fill="#22d37a"/><circle cx="331.9" cy="198.3" r="1.8" fill="#22d37a"/><circle cx="367.3" cy="198.3" r="1.8" fill="#22d37a"/><circle cx="385.0" cy="201.0" r="1.8" fill="#22d37a"/><circle cx="402.7" cy="193.7" r="1.8" fill="#22d37a"/><circle cx="491.2" cy="189.7" r="1.8" fill="#22d37a"/><circle cx="508.8" cy="187.8" r="1.8" fill="#22d37a"/><circle cx="526.5" cy="149.9" r="1.8" fill="#22d37a"/><circle cx="544.2" cy="198.3" r="1.8" fill="#22d37a"/><circle cx="561.9" cy="189.7" r="1.8" fill="#22d37a"/><circle cx="579.6" cy="174.5" r="1.8" fill="#22d37a"/><circle cx="774.2" cy="189.7" r="1.8" fill="#22d37a"/><circle cx="791.9" cy="189.7" r="1.8" fill="#22d37a"/><circle cx="809.6" cy="184.2" r="1.8" fill="#22d37a"/><circle cx="827.3" cy="191.6" r="1.8" fill="#22d37a"/><circle cx="845.0" cy="187.8" r="1.8" fill="#22d37a"/><circle cx="862.7" cy="165.8" r="1.8" fill="#22d37a"/><circle cx="880.4" cy="129.8" r="1.8" fill="#22d37a"/><circle cx="898.1" cy="95.0" r="1.8" fill="#22d37a"/><circle cx="915.8" cy="173.0" r="1.8" fill="#22d37a"/><circle cx="951.2" cy="177.6" r="1.8" fill="#22d37a"/></g>
+<rect x="944.8" y="179.6" width="12.7" height="28.4" fill="url(#bar)"/>
+<g filter="url(#g)"><circle cx="66.5" cy="192.6" r="1.8" fill="#22d37a"/><circle cx="208.1" cy="194.5" r="1.8" fill="#22d37a"/><circle cx="225.8" cy="201.3" r="1.8" fill="#22d37a"/><circle cx="243.5" cy="201.3" r="1.8" fill="#22d37a"/><circle cx="261.2" cy="198.8" r="1.8" fill="#22d37a"/><circle cx="314.2" cy="201.3" r="1.8" fill="#22d37a"/><circle cx="331.9" cy="198.8" r="1.8" fill="#22d37a"/><circle cx="367.3" cy="196.6" r="1.8" fill="#22d37a"/><circle cx="402.7" cy="194.5" r="1.8" fill="#22d37a"/><circle cx="491.2" cy="190.8" r="1.8" fill="#22d37a"/><circle cx="508.8" cy="166.1" r="1.8" fill="#22d37a"/><circle cx="526.5" cy="174.0" r="1.8" fill="#22d37a"/><circle cx="544.2" cy="198.8" r="1.8" fill="#22d37a"/><circle cx="561.9" cy="168.7" r="1.8" fill="#22d37a"/><circle cx="774.2" cy="190.8" r="1.8" fill="#22d37a"/><circle cx="791.9" cy="190.8" r="1.8" fill="#22d37a"/><circle cx="809.6" cy="185.8" r="1.8" fill="#22d37a"/><circle cx="827.3" cy="190.8" r="1.8" fill="#22d37a"/><circle cx="845.0" cy="190.8" r="1.8" fill="#22d37a"/><circle cx="862.7" cy="168.7" r="1.8" fill="#22d37a"/><circle cx="880.4" cy="95.0" r="1.8" fill="#22d37a"/><circle cx="898.1" cy="138.5" r="1.8" fill="#22d37a"/><circle cx="915.8" cy="184.2" r="1.8" fill="#22d37a"/><circle cx="951.2" cy="179.6" r="1.8" fill="#22d37a"/></g>
 <path d="M40 208.5H960" stroke="#222a35"/>
 <text x="40" y="236" fill="#7d8794" font-size="12">52 weeks of contributions</text>
-<text x="960" y="236" fill="#e6edf3" font-size="12" text-anchor="end"><tspan fill="#ff3b4a">308</tspan> in the last year · best week <tspan fill="#22d37a">83</tspan></text>
+<text x="960" y="236" fill="#e6edf3" font-size="12" text-anchor="end"><tspan fill="#ff3b4a">308</tspan> in the last year · best week <tspan fill="#22d37a">92</tspan></text>
 </svg>
